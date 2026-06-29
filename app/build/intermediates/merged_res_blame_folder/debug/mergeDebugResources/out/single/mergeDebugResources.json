@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_bg_danger.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\bg_danger.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_ic_wifi.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\ic_wifi.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_ic_speed.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\ic_speed.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_bg_progress.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\bg_progress.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_ic_robot_logo.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\ic_robot_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_bg_button.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\bg_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_ic_robot_car.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\ic_robot_car.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_bg_button_active.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\bg_button_active.xml"
+    },
+    {
+        "merged": "com.robotcontrol.app-debug-23:/layout_activity_connection.xml.flat",
+        "source": "com.robotcontrol.app-main-25:/layout/activity_connection.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_bg_panel.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\bg_panel.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_ic_battery.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\ic_battery.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\layout_activity_connection.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\layout\\activity_connection.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_ic_temp.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\ic_temp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_circle_gray.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\circle_gray.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\drawable_circle_green.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\drawable\\circle_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-debug-23:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Anatanosi\\.gradle\\daemon\\9.3.0\\com.robotcontrol.app-main-25:\\layout\\activity_splash.xml"
+    }
+]
